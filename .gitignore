@@ -1,0 +1,31 @@
+# Keil MDK-ARM build outputs & temporary files
+MDK-ARM/EnviroGuard/
+MDK-ARM/build/
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+MDK-ARM/.eide/
+MDK-ARM/.vscode/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/*.scvd
+MDK-ARM/JLinkLog.txt
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.htm
+*.lnp
+*.map
+*.lst
+*.dep
+*.bak
+*.log
+
+# IDE / Editor / OS
+.vscode/
+.clangd
+.mxproject
+.DS_Store
+Thumbs.db

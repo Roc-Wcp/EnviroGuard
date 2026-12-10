@@ -1,0 +1,16 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "app_storage.h": "c",
+            "usart_driver.h": "c",
+            "app_oled.h": "c",
+            "app_sensor.h": "c"
+        }
+    },
+    "extensions": {}
+}
